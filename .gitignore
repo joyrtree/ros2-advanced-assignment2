@@ -1,0 +1,17 @@
+# ROS2 colcon 빌드 시 자동으로 생성되는 폴더
+build/
+install/
+log/
+
+# Python 실행 중 자동으로 생성되는 캐시 폴더
+__pycache__/
+*.pyc
+*.pyo
+
+# 코드 편집기 설정 폴더
+.vscode/
+.idea/
+
+# 운영체제에서 생성할 수 있는 임시 파일
+.DS_Store
+*~
