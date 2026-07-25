@@ -43,9 +43,15 @@ ros2 run sub_pub_pkg 실행파일명
 
 **과제를 수행하며 새롭게 알게 된 점
 Int32MultiArray를 이용하면 여러 개의 데이터를 배열 형태로 전송할 수 있다는 것을 알게 되었다.
+
 Publisher에서 보낸 데이터를 Subscriber에서 원하는 형태로 가공하여 사용할 수 있다는 것을 확인하였다.
+
 GitHub 업로드 과정에서 인증(Authentication) 오류가 발생하였다.
+
 GitHub 비밀번호 대신 Personal Access Token(PAT)을 사용해야 한다는 점을 확인하고 인증 방식을 수정하였다.
+
 colcon build 후에는 반드시 source install/setup.bash를 실행해야 수정한 코드가 반영된다는 것을 배웠다.
+
 ROS2에서는 Topic 이름과 Message 타입이 Publisher와 Subscriber에서 반드시 동일해야 정상적으로 통신된다는 것을 알게 되었다.
-GitHub를 이용하여 ROS2 Workspace를 버전 관리하고 업로드하는 과정을 처음 경험하였다.
+
+GitHub를 이용하여 ROS2 Workspace를 버전 관리하고 업로드하는 과정을 경험하였다.
